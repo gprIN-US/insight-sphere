@@ -29,3 +29,7 @@ next-env.d.tsnode_modules
 .out
 .env*
 
+node_modules
+.next
+.out
+.env*
